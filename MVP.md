@@ -43,11 +43,21 @@ A user logs into the application and navigates to the active race. From the race
 - Completed aid stations should not be editable.
 
 ### Finishing a Race
-the user logs in and from the Home Screen is taken to the race profile page. The user selects the finish race button and is prompted to enter the time.  This time is pre populated with the current time stamp but is editable so the user can put in a time if different. The user submits, the data base is updated and the user is shown a message with confetti on the completion of the race.
+
+The user logs in and from the Home Screen is taken to the race profile page. The user selects the finish race button and is prompted to enter the time.  This time is pre populated with the current time stamp but is editable so the user can put in a time if different. The user submits, the data base is updated and the user is shown a message with confetti on the completion of the race.
 
 - For either other members or the runner associated with the race, once a race has been completed they get the confetti displayed when they log if for the first time after the race has been completed. _(should this just be for the runner?)_
 
 ### Review Completed Race Data
+
+The user logs in and selects a completed race from the home screen.  The user should now see a data related to the completed race.
+
+- a chart which reflects the time of the race by their speed.
+- a chart showing the length of time at each aid station. 
+- a chart of their mood through out the race. 
+- a chart of their calorie consumption. 
+- a chart of their water intake.
+- instructions to review the data on the web dashboard 
 
 ## Database 
 
