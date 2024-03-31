@@ -2,6 +2,11 @@
 
 ## User Flow
 
+### Log In
+A user logs into the application by providing an username/password and sees a section of active races if there is one currently started along with a list of upcoming and completed races.  Navigation should have a home button to take to the Home Screen, a profile button to go to the persons profile where they can change their information, an add button where you can add a race.
+
+### Sign Up 
+A user is provided a walk-through form to collect the required and optional information.  On submit, the user is created in the database and taken to the home page which shows a message to add their first race to begin.
 
 ## Database 
 
