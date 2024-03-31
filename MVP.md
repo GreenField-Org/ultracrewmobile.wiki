@@ -24,7 +24,7 @@ A user logs into account and navigates to a race. The race profile screen will h
 
 ### Starting a race
 
-User logs into account and is taken to the Home Screen. The Home Screen will have an active section with a race in it that has been started or has a race date that matches the current date. The user selects that race card and is taken to a screen with a button to start the race.  When the button is selected, the race record is updated and the user is taken to the Race profile page.  The Profile page shows an indication the race has been started.
+User logs into account and is taken to the Home Screen. The Home Screen will have an active section with a race in it that has been started or has a race date that matches the current date. The user selects that race card and is taken to a screen with a button to start the race.  When the button is selected, the race record is updated and the user is taken to the Race profile page.  The Profile page shows an indication the race has been started with a button to finish the race.
 
 - _Do we need an additional table here to handle start and stop of the race or just update the race record?_
 - There should only be one active race allowed
@@ -32,8 +32,20 @@ User logs into account and is taken to the Home Screen. The Home Screen will hav
 - Linking to the chipped integration through the race form?
 
 ### Crew member at Aid Station
+A user logs into the application and navigates to the active race. From the race profile screen, the user selects an aid station for the list of aid stations. The user is taken to the aid station update form.  The time entered is automatically populated but is editable for situations where the application is being filled out after events at the aid station. The user fills in all the information they have collected from the runner. The user enters the time the runner leave the aid station and selects submit.  On Submit the record is updated and the aid station is marked as completed. 
+
+- how much water they drank
+- estimate of calories eaten (better solution for this in future release)
+- what is their mood
+- did they use the bathroom and what was it (make this fun since it is not fun talking about.)
+- any soreness or pain
+- a note for any additional information 
+- Completed aid stations should not be editable.
 
 ### Finishing a Race
+the user logs in and from the Home Screen is taken to the race profile page. The user selects the finish race button and is prompted to enter the time.  This time is pre populated with the current time stamp but is editable so the user can put in a time if different. The user submits, the data base is updated and the user is shown a message with confetti on the completion of the race.
+
+- For either other members or the runner associated with the race, once a race has been completed they get the confetti displayed when they log if for the first time after the race has been completed. _(should this just be for the runner?)_
 
 ### Review Completed Race Data
 
@@ -53,8 +65,8 @@ Destroy the current DB in MongoDB in favor of Supabase.  We are looking to utili
 
 ## UI 
 
-We will be using neobrutalism for the design of the application.  We need to research to see if we can utilize some thing like [Neobrutalism Components](https://neobrutalism-components.vercel.app) within react native. 
-
 To achieve faster dev time and a quicker product launch we should use a component library so we are not spending too much time developing the components of the applicaiton.
+
+We will be using neobrutalism for the design of the application. It feels a lot more fun and appropriate for the audience. We should utilize the [Neobrutalism Components](https://neobrutalism-components.vercel.app) to create the components needed in react native. 
 
 For a cleaner look we could look at using the [RNUI Component Library](https://wix.github.io/react-native-ui-lib/) and theme it. 
