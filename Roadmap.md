@@ -9,6 +9,8 @@
 - Assign crew members to a race
 - Race goal Setting
 - Enter data for an Aid Station
+- Visual Race data ( premium )
+- Display race data in a table
 
 
 ### Future consideration
@@ -21,3 +23,5 @@
 - Link to chipped race data
 - Ability to export data (likely via email) in a simple format in order to easily see all of the data at once.
 - Pull food from an api to put into a list people can choose from to get calories
+- Wearable version
+-- Heart rate 
