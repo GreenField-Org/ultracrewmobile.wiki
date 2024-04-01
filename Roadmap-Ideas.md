@@ -1,2 +1,0 @@
-- Ability to export data (likely via email) in a simple format in order to easily see all of the data at once.
-- Pull food from an api to put into a list people can choose from to get calories
