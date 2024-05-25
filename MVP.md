@@ -8,6 +8,15 @@ A user logs into the application by providing an username/password and sees a se
 
 A user is provided a walk-through form to collect the required and optional information.  On submit, the user is created in the database and taken to the home page which shows a message to add their first race to begin.
 
+### Create a race checklist
+
+A user can create a checklist which they would be able to use prior to a race to make sure all materials needed are accountable.  
+
+Add the additional links (either in the app or on the web):
+
+(Ultra. Crew Playbook)[https://www.trailrunnermag.com/training/trail-tips-training/100-miles-the-ultra-crew-playbook/]
+(Crewing an Ultramarathon - A complete Guide)[https://ultraversesupplements.com/crewing-an-ultramarathon]
+
 ### Create a Race
 
 A user logs into account and selects ```Add a Race``` either with the navigation button or screen option if they have no races. The User is presented with a form with race information. When the user hits the submit button, the race record is added to the database and the user is provided a toast message of the ```race being successfully added```. 
