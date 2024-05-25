@@ -14,8 +14,8 @@ A user can create a checklist which they would be able to use prior to a race to
 
 Add the additional links (either in the app or on the web):
 
-(Ultra. Crew Playbook)[https://www.trailrunnermag.com/training/trail-tips-training/100-miles-the-ultra-crew-playbook/]
-(Crewing an Ultramarathon - A complete Guide)[https://ultraversesupplements.com/crewing-an-ultramarathon]
+[Ultra. Crew Playbook](https://www.trailrunnermag.com/training/trail-tips-training/100-miles-the-ultra-crew-playbook/)
+[Crewing an Ultramarathon - A complete Guide](https://ultraversesupplements.com/crewing-an-ultramarathon)
 
 ### Create a Race
 
