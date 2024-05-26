@@ -49,7 +49,7 @@ A user logs into the application and navigates to the active race. From the race
 - did they use the bathroom and what was it (make this fun since it is not fun talking about.)
 - any soreness or pain
 - a note for any additional information 
-- Completed aid stations should not be editable.
+- Completed aid stations should be editable.
 
 ### Finishing a Race
 
