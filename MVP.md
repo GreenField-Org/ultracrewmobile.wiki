@@ -28,7 +28,7 @@ A user logs into account and selects ```Add a Race``` either with the navigation
 
 A user logs into account and navigates to a race. The race profile screen will have an option to ```add an aid station``` if others already exist or if no aid stations have been provided. The user selects the ```add an aid station``` button and is taken to a form to fill out the aid station information.  When the user selects submit, the aid station record is added to the database and the user is taken back to the race profile screen showing the new aid station.
 
-- _How should you handle looped races ie. tracks where there is not a designated aid station mile mark?_
+- _How should you handle looped races ie. tracks where there is not a designated aid station mile mark?  Adding the mile mark here will solve this issue. _
 - _Aid stations can be added to a race that has been completed or is in progress._
 
 ### Starting a race
