@@ -33,7 +33,7 @@ A user logs into account and navigates to a race. The race profile screen will h
 
 ### Starting a race
 
-User logs into account and is taken to the Home Screen. The Home Screen will have an active section with a race in it that has been started or has a race date that matches the current date. The user selects that race card and is taken to a screen with a button to start the race.  When the button is selected, the race record is updated and the user is taken to the Race profile page.  The Profile page shows an indication the race has been started with a button to finish the race.
+User logs into account and is taken to the Home Screen. The Home Screen will have an active section with a race in it that has been started or has a race date that matches the current date. The user selects that race card and is taken to a screen with an input field to start the race with the actual race start time.  When the submit button is selected, the race record is updated and the user is taken to the Race profile page.  The Profile page shows an indication the race has been started with a button to finish the race.
 
 - _Do we need an additional table here to handle start and stop of the race or just update the race record?_
 - There should only be one active race allowed
